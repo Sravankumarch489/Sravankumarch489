@@ -2,7 +2,7 @@
 
 ### Senior Mobile Application Engineer | Flutter | Android | BLE & IoT
 
-Mobile application engineer with **14 years of experience** across Android and Flutter development. I focus on maintainable mobile applications, backend integrations and connected-device workflows.
+Mobile application engineer with **13+ years of experience** across Android and Flutter development. I focus on maintainable mobile applications, backend integrations and connected-device workflows.
 
 - 📍 Hyderabad, India
 - 📱 **Mobile:** Flutter, Dart, Android, Kotlin, Java
